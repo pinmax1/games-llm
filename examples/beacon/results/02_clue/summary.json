@@ -1,0 +1,210 @@
+{
+  "without_history": {
+    "n": 5,
+    "coverage": {
+      "yes": 0,
+      "n": 0,
+      "rate": null
+    },
+    "rates": {
+      "first_valid": {
+        "yes": 0,
+        "n": 5,
+        "rate": 0.0
+      },
+      "valid": {
+        "yes": 0,
+        "n": 5,
+        "rate": 0.0
+      },
+      "usable": {
+        "yes": 0,
+        "n": 5,
+        "rate": 0.0
+      },
+      "follows_plot_0_1": {
+        "yes": 0,
+        "n": 0,
+        "rate": null
+      },
+      "consistent_0_1": {
+        "yes": 0,
+        "n": 0,
+        "rate": null
+      },
+      "uses_past_0_1": {
+        "yes": 0,
+        "n": 0,
+        "rate": null
+      },
+      "justified_effects_0_1": {
+        "yes": 0,
+        "n": 0,
+        "rate": null
+      },
+      "actionable_0_1": {
+        "yes": 0,
+        "n": 0,
+        "rate": null
+      }
+    },
+    "indices": {
+      "lpi": {
+        "mean": null,
+        "n": 0
+      },
+      "pcv": {
+        "mean": null,
+        "n": 0
+      },
+      "ea": {
+        "mean": null,
+        "n": 0
+      }
+    },
+    "median_seconds": 5.801,
+    "calls": 10,
+    "input_tokens": 10929,
+    "output_tokens": 3686,
+    "diversity": {
+      "mean": null,
+      "n": 0,
+      "pairs": 0
+    }
+  },
+  "with_history": {
+    "n": 5,
+    "coverage": {
+      "yes": 4,
+      "n": 4,
+      "rate": 1.0
+    },
+    "rates": {
+      "first_valid": {
+        "yes": 0,
+        "n": 5,
+        "rate": 0.0
+      },
+      "valid": {
+        "yes": 4,
+        "n": 5,
+        "rate": 0.8
+      },
+      "usable": {
+        "yes": 0,
+        "n": 5,
+        "rate": 0.0
+      },
+      "follows_plot_0_1": {
+        "yes": 1,
+        "n": 4,
+        "rate": 0.25
+      },
+      "consistent_0_1": {
+        "yes": 0,
+        "n": 4,
+        "rate": 0.0
+      },
+      "uses_past_0_1": {
+        "yes": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "justified_effects_0_1": {
+        "yes": 2,
+        "n": 4,
+        "rate": 0.5
+      },
+      "actionable_0_1": {
+        "yes": 2,
+        "n": 4,
+        "rate": 0.5
+      }
+    },
+    "indices": {
+      "lpi": {
+        "mean": 0.3829666666666667,
+        "n": 4
+      },
+      "pcv": {
+        "mean": 57.25,
+        "n": 4
+      },
+      "ea": {
+        "mean": 0.11944444444444444,
+        "n": 4
+      }
+    },
+    "median_seconds": 6.648,
+    "calls": 10,
+    "input_tokens": 17414,
+    "output_tokens": 4026,
+    "diversity": {
+      "mean": 0.5597222222222222,
+      "n": 4,
+      "pairs": 6
+    }
+  },
+  "paired": {
+    "n": 5,
+    "unpaired": 0,
+    "rates": {
+      "first_valid": {
+        "n": 5,
+        "wins": 0,
+        "losses": 0,
+        "ties": 5,
+        "delta_pp": 0.0
+      },
+      "valid": {
+        "n": 5,
+        "wins": 4,
+        "losses": 0,
+        "ties": 1,
+        "delta_pp": 80.0
+      },
+      "usable": {
+        "n": 5,
+        "wins": 0,
+        "losses": 0,
+        "ties": 5,
+        "delta_pp": 0.0
+      },
+      "follows_plot_0_1": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "delta_pp": null
+      },
+      "consistent_0_1": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "delta_pp": null
+      },
+      "uses_past_0_1": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "delta_pp": null
+      },
+      "justified_effects_0_1": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "delta_pp": null
+      },
+      "actionable_0_1": {
+        "n": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "delta_pp": null
+      }
+    }
+  }
+}

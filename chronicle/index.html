@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='11' fill='%23115d50'/%3E%3Cpath d='M16 12h10L29 34H13Z' fill='white'/%3E%3Cpath d='M15 22l12-5v5L15 27ZM15 10l6-6 6 6' fill='%23ffb464'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Летопись · Истории</title>
+  <style>/*review.css*/
+  /*viewer.css*/</style>
+</head>
+<body>
+  <header>
+    <div class="wrap line">
+      <a class="identity" href="/">
+        <svg class="logo" width="38" height="38" viewBox="0 0 42 42" aria-hidden="true">
+          <rect width="42" height="42" rx="11" fill="#115d50"/>
+          <path d="M18 14h6l2 17H16z" fill="#fffbed"/><path d="M16.5 22l8-4 .5 4-9 4z" fill="#e9976e"/>
+          <path d="M16 11l5-4 5 4M14 31h14M21 5v2M12 14l-5 1M30 14l5 1M8 35q4-3 9 0t9 0q4-3 8 0" fill="none" stroke="#fffbed" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+          <path d="M17 11h8v5h-8z" fill="#ffd57a"/>
+        </svg>
+        <div><b>Летопись</b><span id="title" hidden></span></div>
+      </a>
+      <nav class="line pageTools">
+        <a id="home" class="button secondary" href="/" hidden>Все истории</a>
+        <a id="world" class="button secondary" hidden>Графы мира</a>
+        <a id="proposals" class="button primary" hidden>Предложения Qwen</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap" id="startHint" hidden>
+    <h1 class="hero">Летопись</h1>
+    <p>Запусти <b>start.cmd</b> в папке проекта, затем <a href="http://127.0.0.1:8765/">открой список историй</a>.</p>
+  </div>
+  <main id="library" class="wrap" hidden>
+    <div class="line hero">
+      <h1>Выбери историю</h1>
+      <a class="button secondary" id="reload" href="/">Обновить</a>
+    </div>
+    <p id="issue" role="alert" hidden></p>
+    <div id="stories"></div>
+    <details id="how">
+      <summary>Как добавить историю</summary>
+      <p>Создай папку в <code>examples</code> и положи в неё <code>world.json</code> с завязкой и участниками. Можно взять за образец <code>examples/tram/world.json</code>.</p>
+      <p>Нажми «Обновить» и выбери историю. При первом открытии появится база с пройденными стартовыми квестами. Если квестов ещё нет, их можно сгенерировать с помощью Qwen.</p>
+    </details>
+  </main>
+  <main id="graphs" class="wrap" hidden></main>
+  <main id="review" class="wrap" hidden>
+    <div class="line hero">
+      <h1>Предложения Qwen</h1>
+      <div id="actions" class="line">
+        <button id="refresh" class="button secondary icon" title="Обновить список" aria-label="Обновить список"></button>
+        <div class="modelPicker">
+          <label for="model">Модель</label>
+          <select id="model" title="Модель для нового варианта"></select>
+        </div>
+        <button class="button primary" id="generate" aria-live="polite">Новый вариант</button>
+      </div>
+    </div>
+    <p id="noModels" role="status" hidden>Модели для генерации не установлены. Сохранённые варианты можно просматривать и выбирать.</p>
+    <div id="warnings" role="alert" hidden></div>
+    <div class="layout">
+      <aside>
+        <button id="pending" hidden></button>
+        <label for="runs" class="eyebrow">Серия генераций</label>
+        <select id="runs" aria-label="Серия генераций"></select>
+        <div class="tabs" id="tabs" aria-label="Фильтр по статусу"></div>
+        <div id="list"></div>
+      </aside>
+      <article id="detail" aria-label="Просмотр квеста"></article>
+    </div>
+  </main>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="dialog" aria-labelledby="question" aria-describedby="explanation">
+    <h2 id="question"></h2>
+    <p id="explanation"></p>
+    <div class="line"><button class="button secondary" id="cancel">Отмена</button>
+      <button class="button primary" id="confirm">Подтвердить</button></div>
+  </dialog>
+  <script type="application/json" id="boot">__BOOT__</script>
+  <script>if(location.protocol==="file:")document.getElementById("startHint").hidden=false;</script>
+  <script>/*viewer.js*/</script>
+  <script>/*review.js*/</script>
+</body>
+</html>
